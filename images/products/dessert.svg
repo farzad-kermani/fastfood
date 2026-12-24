@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380">
+    <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#F8E2EC"/><stop offset="1" stop-color="#FFF4E6"/></linearGradient></defs>
+    <rect width="440" height="380" rx="34" fill="url(#g)"/><circle cx="220" cy="190" r="155" fill="#D83B32" opacity=".10"/>
+    <path d="M105 155 Q110 65 220 65 Q330 65 335 155Z" fill="#D99035"/><path d="M105 165H335L320 205H120Z" fill="#F2C66D"/><path d="M120 210H320L300 245H140Z" fill="#8C3F22"/><path d="M105 250H335Q330 300 220 300Q110 300 105 250Z" fill="#D99035"/><path d="M120 160Q160 145 195 160T270 160T325 160" stroke="#4D8A43" stroke-width="12" fill="none"/><text x="220" y="350" text-anchor="middle" font-family="Arial" font-size="18" fill="#5A3024">FRESH • TASTY • DAILY</text></svg>
